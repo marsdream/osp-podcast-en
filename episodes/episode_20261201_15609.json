@@ -1,0 +1,11 @@
+{
+  "id": "20261201_15609",
+  "title": "TelemetryCleaner Wants to Rip Out the Iconless Carrier Components Hiding in Chinese Phones",
+  "link": "https://osp.io/en/archives/15609",
+  "date": "2026-12-01T15:02:54",
+  "audio_file": "episode_20261201_15609.mp3",
+  "file_size_kb": 3440,
+  "num_segments": 14,
+  "has_intro_outro": true,
+  "script": "{\n\"podcast_transcripts\": [\n  {\n    \"speaker_id\": 0,\n    \"dialog\": \"Hey everyone, welcome back! So today we're talking about something that honestly blew my mind when I read about it. There's this open-source tool called TelemetryCleaner, and it does one specific thing — it finds and removes hidden carrier tracking components on Chinese Android phones.\"\n  },\n  {\n    \"speaker_id\": 1,\n    \"dialog\": \"Yeah, right? It's wild how much data these things are quietly collecting. You know, carrier backend components that don't even show up in your app drawer. They're reading your location, your SIM ID, every app you install — and uploading it somewhere. Package names like SystemHelper or RegService, totally invisible to the average user.\"\n  },\n  {\n    \"speaker_id\": 0,\n    \"dialog\": \"And get this — the repo just dropped on November 11th, and by late November it already had over four thousand stars. For a single-contributor project with fifty-one commits? That's insane growth.\"\n  },\n  {\n    \"speake"
+}
