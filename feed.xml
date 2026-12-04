@@ -12,6 +12,15 @@
     <atom:link href="https://podcast-en.herebuy.us/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title><![CDATA[Open-source and closed-source models are on two different growth curves]]></title>
+      <link>https://osp.io/en/archives/15625</link>
+      <description><![CDATA[Open-source and closed-source models are on two different growth curves]]></description>
+      <enclosure url="https://podcast-en.herebuy.us/episodes/episode_20261203_15625.mp3" type="audio/mpeg" length="4646912"/>
+      <pubDate>Thu, 03 Dec 2026 15:10:03 GMT</pubDate>
+      <guid isPermaLink="false">20261203_15625</guid>
+      <itunes:image href="https://img.osp.io/podcastcover.png"/>
+    </item>
+    <item>
       <title><![CDATA[TelemetryCleaner Wants to Rip Out the Iconless Carrier Components Hiding in Chinese Phones]]></title>
       <link>https://osp.io/en/archives/15609</link>
       <description><![CDATA[TelemetryCleaner Wants to Rip Out the Iconless Carrier Components Hiding in Chinese Phones]]></description>

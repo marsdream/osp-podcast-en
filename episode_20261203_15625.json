@@ -1,0 +1,11 @@
+{
+  "id": "20261203_15625",
+  "title": "Open-source and closed-source models are on two different growth curves",
+  "link": "https://osp.io/en/archives/15625",
+  "date": "2026-12-03T15:10:03",
+  "audio_file": "episode_20261203_15625.mp3",
+  "file_size_kb": 4538,
+  "num_segments": 19,
+  "has_intro_outro": true,
+  "script": "{\n  \"podcast_transcripts\": [\n    {\n      \"speaker_id\": 0,\n      \"dialog\": \"Hey everyone, welcome back! So today I've got something really juicy for you. Nathan Lambert from Interconnects made this provocative call about the future AI landscape — and honestly, it might flip everything we thought we knew on its head.\"\n    },\n    {\n      \"speaker_id\": 1,\n      \"dialog\": \"Oh yeah, I read that piece. His core argument is pretty straightforward but kind of counterintuitive — he says it's not really about technology anymore, it's about economics. Specifically, whether users are willing to keep shelling out insane premiums for those top-tier closed-source models.\"\n    },\n    {\n      \"speaker_id\": 0,\n      \"dialog\": \"Right, right. And you'd think that's just investment commentary, but for the open-source crowd, this is actually really good news. He talks about how closed-source labs are basically selling the 'top intelligence slot.' Coding agents were like the canary in the coal mine here — tha"
+}
