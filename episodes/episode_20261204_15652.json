@@ -1,0 +1,11 @@
+{
+  "id": "20261204_15652",
+  "title": "Frigate 0.18: Bringing AI Camera Recognition Home — and Patching an RCE Along the Way",
+  "link": "https://osp.io/en/archives/15652",
+  "date": "2026-12-04T15:14:17",
+  "audio_file": "episode_20261204_15652.mp3",
+  "file_size_kb": 5520,
+  "num_segments": 17,
+  "has_intro_outro": true,
+  "script": "{\n  \"podcast_transcripts\": [\n    {\n      \"speaker_id\": 0,\n      \"dialog\": \"Okay, so today we are talking about Frigate, and honestly, the moment I read about this thing, I was like, wait, I have been handing my entire street's video feed to some random cloud server just to check if my package arrived? That is wild.\"\n    },\n    {\n      \"speaker_id\": 1,\n      \"dialog\": \"Right? And you know, if you have any camera at home, you feel this. You set up a cloud NVR, you think you get facial recognition, and then suddenly there is a separate SKU for it. Or your free AI features quietly move behind a paywall six months later. It is this constant little surprise billing situation.\"\n    },\n    {\n      \"speaker_id\": 0,\n      \"dialog\": \"Exactly! And that is basically where Frigate comes in. So it is this open-source NVR, right? It runs entirely on your own machine. Docker container, no subscription, no cloud. All the AI object detection is happening locally.\"\n    },\n    {\n      \"speaker_id\": 1,\n    "
+}
