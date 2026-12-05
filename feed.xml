@@ -12,6 +12,15 @@
     <atom:link href="https://podcast-en.herebuy.us/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title><![CDATA[Frigate 0.18: Bringing AI Camera Recognition Home — and Patching an RCE Along the Way]]></title>
+      <link>https://osp.io/en/archives/15652</link>
+      <description><![CDATA[Frigate 0.18: Bringing AI Camera Recognition Home — and Patching an RCE Along the Way]]></description>
+      <enclosure url="https://podcast-en.herebuy.us/episodes/episode_20261204_15652.mp3" type="audio/mpeg" length="5652480"/>
+      <pubDate>Fri, 04 Dec 2026 15:14:17 GMT</pubDate>
+      <guid isPermaLink="false">20261204_15652</guid>
+      <itunes:image href="https://img.osp.io/podcastcover.png"/>
+    </item>
+    <item>
       <title><![CDATA[Open-source and closed-source models are on two different growth curves]]></title>
       <link>https://osp.io/en/archives/15625</link>
       <description><![CDATA[Open-source and closed-source models are on two different growth curves]]></description>
