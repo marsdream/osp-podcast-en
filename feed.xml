@@ -12,6 +12,15 @@
     <atom:link href="https://podcast-en.herebuy.us/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title><![CDATA[LibreOffice monthly downloads are approaching 6 million, but TDF won't say what that milestone is]]></title>
+      <link>https://osp.io/en/archives/15771</link>
+      <description><![CDATA[LibreOffice monthly downloads are approaching 6 million, but TDF won't say what that milestone is]]></description>
+      <enclosure url="https://podcast-en.herebuy.us/episodes/episode_20261215_15771.mp3" type="audio/mpeg" length="5097472"/>
+      <pubDate>Tue, 15 Dec 2026 14:59:08 GMT</pubDate>
+      <guid isPermaLink="false">20261215_15771</guid>
+      <itunes:image href="https://img.osp.io/podcastcover.png"/>
+    </item>
+    <item>
       <title><![CDATA[Frigate 0.18: Bringing AI Camera Recognition Home — and Patching an RCE Along the Way]]></title>
       <link>https://osp.io/en/archives/15652</link>
       <description><![CDATA[Frigate 0.18: Bringing AI Camera Recognition Home — and Patching an RCE Along the Way]]></description>
