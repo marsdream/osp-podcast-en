@@ -1,0 +1,11 @@
+{
+  "id": "20261216_15779",
+  "title": "Ubuntu 24.04 LTS Gets Its First Post-Quantum Cryptography Test PPA: OpenSSL 3.5 Brings ML-KEM Hybrid Key Exchange to Noble",
+  "link": "https://osp.io/en/archives/15779",
+  "date": "2026-12-16T15:01:16",
+  "audio_file": "episode_20261216_15779.mp3",
+  "file_size_kb": 4649,
+  "num_segments": 16,
+  "has_intro_outro": true,
+  "script": "{\"podcast_transcripts\": [{\"speaker_id\": 0, \"dialog\": \"Hey everyone, welcome back to the show! Okay, so today we've got a tech topic that's been bugging me for a few days, and I'm so excited to unpack it. It's about Ubuntu, post-quantum cryptography, and a little PPA that Canonical just dropped. Right?\"}, {\"speaker_id\": 1, \"dialog\": \"Yeah, and honestly, it's a big deal, but I think it's also been kind of misread in the community. So let me set the stage. Back on December eleventh, twenty twenty-six, Ubuntu's Crypto Squad announced on Discourse that their first post-quantum test PPA for twenty-four point zero four LTS is live. And they're very upfront about it. This is an early, open testing preview. Not for your production servers. You know, play with it on a throwaway machine, that kind of vibe.\"}, {\"speaker_id\": 0, \"dialog\": \"Mm-hmm. And I love that they're being transparent about it. So why now, though? Like, what triggered this?\"}, {\"speaker_id\": 1, \"dialog\": \"Well, it ties directly"
+}
