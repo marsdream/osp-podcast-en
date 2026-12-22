@@ -1,0 +1,11 @@
+{
+  "id": "20261221_15834",
+  "title": "The Linux Foundation Launches the Space Grade Linux Foundation, the Last Vendor-Neutral Linux Base for Space",
+  "link": "https://osp.io/en/archives/15834",
+  "date": "2026-12-21T15:01:36",
+  "audio_file": "episode_20261221_15834.mp3",
+  "file_size_kb": 6097,
+  "num_segments": 19,
+  "has_intro_outro": true,
+  "script": "{\n  \"podcast_transcripts\": [\n    {\n      \"speaker_id\": 0,\n      \"dialog\": \"Hey everyone, welcome back! Okay, so today we've got something that honestly made me go, 'Wait, space has its own Linux Foundation project now?' And the answer is yes. It's called Space Grade Linux, or SGL. And I've got our regular guy to walk us through why this actually matters. So what's the deal?\"\n    },\n    {\n      \"speaker_id\": 1,\n      \"dialog\": \"Right, so here's the thing. The Linux Foundation just announced the SGL Foundation back in December at Open Source Summit Japan in Tokyo. It's a Yocto-based reference distribution built specifically for space systems. And you know what's wild? Nine founding members signed on, and over thirty organizations are already in the mix. We're talking the European Space Agency, NASA-adjacent folks, Open Robotics, Wind River. It's a pretty heavy lineup.\"\n    },\n    {\n      \"speaker_id\": 0,\n      \"dialog\": \"Okay but wait, why did we need this? Like, couldn't they just, I do"
+}
