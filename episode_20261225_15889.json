@@ -1,0 +1,11 @@
+{
+  "id": "20261225_15889",
+  "title": "ShrimpReel (500+ Stars) Turns “One Trending Keyword, One Site” Into a Reusable Open-Source Pipeline",
+  "link": "https://osp.io/en/archives/15889",
+  "date": "2026-12-25T14:59:34",
+  "audio_file": "episode_20261225_15889.mp3",
+  "file_size_kb": 4671,
+  "num_segments": 12,
+  "has_intro_outro": true,
+  "script": "{\"podcast_transcripts\": [{\"speaker_id\": 0, \"dialog\": \"Okay, so I've been reading this thing called ShrimpReel and I honestly, I was like, wait, what is this person actually building? Because you know, the whole 'upload a photo, get a viral dance video' thing has been, what, last year's biggest trend? And I thought that space was completely saturated.\"}, {\"speaker_id\": 1, \"dialog\": \"Yeah, and it kind of was, right? Like, everyone was building these little SaaS sites around some trending keyword, and they were all closed, all paywalled, all the same. You sign up, you top up credits, you watch ads, you get your little video. And that was basically the entire experience. So the question was, why can't you just... get the code?\"}, {\"speaker_id\": 0, \"dialog\": \"Right, and that's exactly what ShrimpReel does. It's MIT licensed, open source, like five hundred and change stars, two hundred and fifteen forks. The author goes by Qianshui Xia, which I think translates to something like 'Shallow Wat"
+}
