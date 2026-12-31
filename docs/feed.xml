@@ -12,6 +12,15 @@
     <atom:link href="https://podcast-en.herebuy.us/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title><![CDATA[ESPHome Sensor Nodes: Pick the ESP32 Board by the Job, Not the Listing]]></title>
+      <link>https://osp.io/en/archives/15961</link>
+      <description><![CDATA[ESPHome Sensor Nodes: Pick the ESP32 Board by the Job, Not the Listing]]></description>
+      <enclosure url="https://podcast-en.herebuy.us/episodes/episode_20261231_15961.mp3" type="audio/mpeg" length="6809600"/>
+      <pubDate>Thu, 31 Dec 2026 08:30:00 GMT</pubDate>
+      <guid isPermaLink="false">20261231_15961</guid>
+      <itunes:image href="https://img.osp.io/podcastcover.png"/>
+    </item>
+    <item>
       <title><![CDATA[ShrimpReel (500+ Stars) Turns “One Trending Keyword, One Site” Into a Reusable Open-Source Pipeline]]></title>
       <link>https://osp.io/en/archives/15889</link>
       <description><![CDATA[ShrimpReel (500+ Stars) Turns “One Trending Keyword, One Site” Into a Reusable Open-Source Pipeline]]></description>
