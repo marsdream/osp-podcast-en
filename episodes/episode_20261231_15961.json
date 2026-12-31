@@ -1,0 +1,11 @@
+{
+  "id": "20261231_15961",
+  "title": "ESPHome Sensor Nodes: Pick the ESP32 Board by the Job, Not the Listing",
+  "link": "https://osp.io/en/archives/15961",
+  "date": "2026-12-31T08:30:00",
+  "audio_file": "episode_20261231_15961.mp3",
+  "file_size_kb": 6650,
+  "num_segments": 25,
+  "has_intro_outro": true,
+  "script": "{\n  \"podcast_transcripts\": [\n    {\n      \"speaker_id\": 0,\n      \"dialog\": \"Hey everyone, welcome back to the show! Today we are getting a little nerdy, a little technical, but honestly it's one of my favorite corners of the smart-home world. We're talking ESPHome, and more specifically, how you actually pick the right little board to build your own sensor nodes.\"\n    },\n    {\n      \"speaker_id\": 1,\n      \"dialog\": \"Yeah, and look, I know the name ESPHome sounds intimidating, but the whole thing is actually pretty elegant. You just describe a device in YAML. Like, 'okay, this pin is a relay, that I2C sensor is my temperature reading.' And then ESPHome compiles the firmware, you flash it over USB one single time, and after that it just updates over Wi-Fi forever. No vendor app. No cloud account. It just sits in your Home Assistant dashboard.\"\n    },\n    {\n      \"speaker_id\": 0,\n      \"dialog\": \"Right, right. And I think that last part is huge. You know how most of these smart-home gadget"
+}
